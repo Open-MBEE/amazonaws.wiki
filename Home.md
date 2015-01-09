@@ -38,6 +38,9 @@ Your instance will take some time to come up, you can monitor it in the EC2 cons
  * chmod 400 mykey.pem
 * SSH into your machine (under your instances dashboard you should be able to find your IP address)
  * ssh -l ec2-user -i mykey.pem aws_ip_address
+  * Permanently add the pem to your ssh keys, by
+   * moving mykey.pem to ~/.ssh
+   * ssh-add mykey.pem
 * ALMOST THERE
  * follow the README in /opt/ on how to configure
  * mostly if things aren't already running, you need to start postgresql and tomcat (run following as root)
